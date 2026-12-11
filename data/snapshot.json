@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "session": "close",
-  "updated_at": "2026-12-10T16:26-05:00",
+  "date": "2026-12-11",
+  "session": "morning",
+  "updated_at": "2026-12-11T08:17-05:00",
   "items": [
     {
       "key": "spy",
@@ -67,10 +67,10 @@
       "key": "btc",
       "label": "Bitcoin",
       "kind": "usd0",
-      "price": 47258.66,
-      "change": -2907.14,
-      "change_pct": -5.7951,
-      "as_of": "2026-12-10",
+      "price": 46776.95,
+      "change": -1733,
+      "change_pct": -3.5725,
+      "as_of": "2026-12-11",
       "source": "Finnhub"
     },
     {
@@ -85,14 +85,14 @@
     }
   ],
   "start": {
-    "spy": 724.75,
-    "qqq": 653.69,
-    "dia": 507.6,
-    "y10": 4.92,
-    "uso": 137.22,
-    "gld": 352.71,
-    "btc": 48513.39,
-    "uup": 29.92
+    "spy": 703.5,
+    "qqq": 632.6,
+    "dia": 491.58,
+    "y10": 4.93,
+    "uso": 136.33,
+    "gld": 338.14,
+    "btc": 46776.95,
+    "uup": 30.27
   },
   "sources": "Finnhub (funds and bitcoin); U.S. Treasury (10-year yield)"
 }
