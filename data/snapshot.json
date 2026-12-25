@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
-  "session": "morning",
-  "updated_at": "2026-12-25T08:13-05:00",
+  "session": "close",
+  "updated_at": "2026-12-25T16:23-05:00",
   "items": [
     {
       "key": "spy",
@@ -67,9 +67,9 @@
       "key": "btc",
       "label": "Bitcoin",
       "kind": "usd0",
-      "price": 49654.41,
-      "change": 1069.43,
-      "change_pct": 2.2012,
+      "price": 49482.68,
+      "change": 1021.2,
+      "change_pct": 2.1072,
       "as_of": "2026-12-25",
       "source": "Finnhub"
     },
